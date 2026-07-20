@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="8 Bits es una tienda online especializada en consolas y videojuegos retro. Descubrí clásicos como NES, Game Boy, Sega Genesis y PlayStation 1.">
+    <meta name="keywords" content="videojuegos retro, consolas retro, Nintendo NES, Game Boy, Sega Genesis, PlayStation 1, tienda de videojuegos">
+    <meta name="author" content="Francisco Costantino">
     <title>8 Bits</title>
+    <link rel="icon" href="img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -16,6 +20,9 @@
     <header> 
      <h1>8 Bits</h1>
      <p>Tienda Retro de Videojuegos y Consolas</p>
+     <p id="contadorCarrito">
+    🛒 Carrito: 0
+     </p>
     </header>
 
     <nav>
@@ -39,14 +46,14 @@
         Tu tienda especializada en consolas y videojuegos retro.
     </p>
 
-    <img src="img/banner.jpg" alt="Consolas retro">
+    <img src="img/banner.jpg" alt="Banner de la tienda 8 Bits con consolas y videojuegos retro">
 
     <h3>Revive la época dorada de los videojuegos</h3>
 
 <iframe
     width="560"
     height="315"
-    src="https://www.youtube.com/watch?v=dvjapcHsqXY"
+    src="https://www.youtube.com/embed/j1XYbI6JcXI?si=bwO-ymJPRyCLXghg"
     title="Video Retro"
     allowfullscreen>
 </iframe>
@@ -57,35 +64,25 @@
 
     <h2>Productos</h2>
 
-    <div class="contenedor-productos">
-
-        <div class="card">
-            <h3>Nintendo NES</h3>
-            <p>La clásica consola de 8 bits.</p>
-            <p>$120</p>
-        </div>
-
-        <div class="card">
-            <h3>Game Boy</h3>
-            <p>La portátil que marcó una generación.</p>
-            <p>$90</p>
-        </div>
-
-        <div class="card">
-            <h3>Sega Genesis</h3>
-            <p>La rival histórica de Nintendo.</p>
-            <p>$150</p>
-        </div>
-
-        <div class="card">
-            <h3>PlayStation 1</h3>
-            <p>El comienzo de una leyenda.</p>
-            <p>$180</p>
-        </div>
+    <div class="contenedor-productos" id="listaProductos">
 
     </div>
 
-</section>
+    </section>
+
+<section id="carrito">
+
+    <h2>Mi carrito</h2>
+
+    <div id="listaCarrito">
+
+    </div>
+    <p id="totalCarrito">
+    Total: $0
+    </p>
+
+    </section>
+
 
         <section id="reseñas">
 
@@ -121,7 +118,7 @@
 
     <h2>Contacto</h2>
 
-    <form action="https://formspree.io/f/mwvzaabk" method="POST">
+    <form id="formularioContacto" action="https://formspree.io/f/mwvzaabk" method="POST">
 
         <label for="nombre">Nombre:</label>
         <input type="text" id="nombre" name="nombre" required>
@@ -133,6 +130,8 @@
         <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
         <button type="submit">Enviar</button>
+        
+        <p id="mensajeFormulario"></p>
 
     </form>
 
@@ -143,6 +142,8 @@
     <footer>
      <p>© 2026 8 Bits - Todos los derechos reservados</p>
     </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
